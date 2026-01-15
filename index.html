@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Delicioso mundo de Pao - Dulces y Algo más</title>
+    <link rel="icon" href="./img/logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;500;700&family=Sacramento&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <div class="logo-circle">
+                    <i data-lucide="cookie" class="pao-icon"></i>
+                </div>
+                <span class="logo-text">Mundo de <span>Pao</span></span>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Dulces</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#nosotros">Nuestra Magia</a></li>
+                <li><a href="#contacto">Pide Aquí</a></li>
+            </ul>
+
+            <div class="menu-toggle">
+                <i data-lucide="cake-slice"></i>
+            </div>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-shape"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i data-lucide="star" size="16"></i>
+                <span>Hecho con amor en Punto Fijo</span>
+            </div>
+            
+            <h1>El Delicioso <br><span class="highlight">Mundo de Pao</span></h1>
+            <p class="hero-desc">Repostería artesanal que alegra el corazón. Descubre el sabor de la verdadera felicidad en cada bocado.</p>
+            
+            <div class="hero-actions">
+                <a href="#productos" class="btn-primary">Explorar Dulces <i data-lucide="shopping-bag"></i></a>
+                <a href="#contacto" class="btn-soft">¡Quiero un pedido!</a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <i data-lucide="smile"></i>
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Felicidad</span>
+                </div>
+                <div class="stat-card">
+                    <i data-lucide="utensils"></i>
+                    <span class="stat-number">20+</span>
+                    <span class="stat-label">Recetas</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <img src="./img/img6.jpg" alt="Postres de Pao" class="floating-img">
+        </div>
+    </section>
+
+    <section id="productos" class="menu-section">
+        <div class="container">
+            <div class="section-title">
+                <span class="top-subtitle">TENTACIONES</span>
+                <h2>Nuestras Especialidades</h2>
+            </div>
+
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="card-image">
+                        <div class="price-tag">$3.50</div>
+                        <img src="./img/img1.jpg" alt="Torta">
+                    </div>
+                    <div class="card-content">
+                        <h3>Porción del Día</h3>
+                        <p>Bizcocho esponjoso con el toque secreto de Pao.</p>
+                        <button class="btn-order-wsp">Lo quiero <i data-lucide="heart"></i></button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="card-image">
+                        <div class="price-tag">$20</div>
+                        <img src="./img/img5.jpg" alt="Torta">
+                    </div>
+                    <div class="card-content">
+                        <h3>Alegrando tus celebraciones</h3>
+                        <p>Decoraciones y Relleno con sabores únicos.</p>
+                        <button class="btn-order-wsp">Lo quiero <i data-lucide="heart"></i></button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="card-image">
+                        <div class="price-tag">$25</div>
+                        <img src="./img/img2.jpg" alt="Personalizada">
+                    </div>
+                    <div class="card-content">
+                        <h3>Personalizados</h3>
+                        <p>Diseños únicos para tus momentos más especiales.</p>
+                        <button class="btn-order-wsp">Consultar <i data-lucide="heart"></i></button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="card-image">
+                        <div class="price-tag">$18</div>
+                        <img src="./img/img3.jpg" alt="Quesillo">
+                    </div>
+                    <div class="card-content">
+                        <h3>El Consentido</h3>
+                        <p>Decoraciones de tus personajes favoritos.</p>
+                        <button class="btn-order-wsp">Pedir <i data-lucide="heart"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="services-section">
+        <div class="container">
+            <div class="services-grid">
+                <div class="service-card">
+                    <i data-lucide="bike" class="s-icon"></i>
+                    <h3>Dulce Envío</h3>
+                    <p>Llevamos el antojo hasta tu puerta en Punto Fijo.</p>
+                </div>
+                <div class="service-card active">
+                    <i data-lucide="gift" class="s-icon"></i>
+                    <h3>Regalos</h3>
+                    <p>Cajas personalizadas para sorprender a quien amas.</p>
+                </div>
+                <div class="service-card">
+                    <i data-lucide="party-popper" class="s-icon"></i>
+                    <h3>Eventos</h3>
+                    <p>Mesas de postres que tus invitados no olvidarán.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="nosotros" class="nosotros-section">
+    <div class="container nosotros-wrapper">
+        
+        <div class="nosotros-info">
+            <span class="pao-subtitle">NUESTRA MAGIA</span>
+            <h2 class="pao-title">Dulzura con Propósito</h2>
+            
+            <p class="pao-description">
+                <strong>El Delicioso mundo de Pao</strong> nace de la pasión por los postres artesanales y el deseo de llevar momentos dulces a cada rincón de <strong>Punto Fijo</strong>. Creemos que un trozo de torta puede transformar un día ordinario en algo especial.
+            </p>
+
+            <div class="pao-values">
+                <div class="value-card">
+                    <div class="value-icon-circle">
+                        <i data-lucide="heart"></i>
+                    </div>
+                    <div class="value-text">
+                        <h4>Hecho con Amor</h4>
+                        <p>Cada porción es preparada con dedicación y cariño artesanal para ti.</p>
+                    </div>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon-circle">
+                        <i data-lucide="leaf"></i>
+                    </div>
+                    <div class="value-text">
+                        <h4>Ingredientes Premium</h4>
+                        <p>Solo usamos productos certificados para garantizar frescura total.</p>
+                    </div>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon-circle">
+                        <i data-lucide="map-pin"></i>
+                    </div>
+                    <div class="value-text">
+                        <h4>Compromiso Local</h4>
+                        <p>Orgullosos de endulzar los hogares de nuestro querido Falcón.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="nosotros-visual">
+            <div class="experience-card">
+                <div class="exp-content">
+                    <span class="exp-emoji">🎂</span>
+                    <h3>"Un dulce para cada momento"</h3>
+                    <p>— Filosofía Pao SweetWorld</p>
+                </div>
+                <div class="decor-circle circle-1"></div>
+                <div class="decor-circle circle-2"></div>
+            </div>
+            
+            <div class="stat-pill">
+                <strong>80+</strong>
+                <span>Porciones Semanales</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="contacto" class="contacto-section">
+    <div class="container">
+        <div class="contacto-bubble">
+            
+            <div class="sweet-decor decor-1"><i data-lucide="heart"></i></div>
+            <div class="sweet-decor decor-2"><i data-lucide="cookie"></i></div>
+
+            <div class="contacto-header">
+                <span class="tierno-tag">¿Hablamos?</span>
+                <h2 class="tierno-title">¡Endulcemos tu día juntos!</h2>
+                <p class="tierno-p">Escríbenos para pedidos especiales, dudas o simplemente para saludarnos. Estamos listos para preparar tu próximo antojo favorito.</p>
+            </div>
+
+            <div class="contacto-grid">
+                <div class="c-card card-pink">
+                    <div class="c-icon-wrap">
+                        <i data-lucide="phone-forwarded"></i>
+                    </div>
+                    <h4>Llámanos</h4>
+                    <p>Atención personalizada</p>
+                    <a href="tel:+584246375004" class="c-btn">+58 424-6375004</a>
+                </div>
+
+                <div class="c-card card-green">
+                    <div class="c-icon-wrap">
+                        <i data-lucide="message-circle-heart"></i>
+                    </div>
+                    <h4>WhatsApp</h4>
+                    <p>Pedidos en un clic</p>
+                    <a href="https://wa.me/584246375004" class="c-btn wsp-btn">Enviar Mensajito</a>
+                </div>
+            </div>
+
+            <div class="info-footer-pao">
+                <div class="info-item-pao">
+                    <i data-lucide="map-pin"></i>
+                    <div>
+                        <strong>Zona de Entrega</strong>
+                        <p>Punto Fijo, Estado Falcón</p>
+                    </div>
+                </div>
+                <div class="info-item-pao">
+                    <i data-lucide="clock"></i>
+                    <div>
+                        <strong>Horario Dulce</strong>
+                        <p>Lun a Sáb: 9am - 7pm</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <footer class="main-footer">
+        <div class="footer-wave"></div>
+        <div class="container">
+            <div class="footer-content">
+                <h3>El Delicioso mundo de Pao</h3>
+                <p>Dulces y Algo más...</p>
+                <div class="social-pills">
+                    <a href="#"><i data-lucide="instagram"></i> Instagram</a>
+                    <a href="#"><i data-lucide="facebook"></i> Facebook</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Pao Sweet World | Hecho con ✨ por Pao</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
